@@ -59,4 +59,4 @@ react-final-exam/
 5. Open the link shown in the terminal (usually <http://localhost:5173>)
 
 ## Author
-Name: _Your Name_ · Section: _Your Section_
+Name: ChuaLuelJay · Section: BSCpE-4A
